@@ -1,0 +1,22 @@
+{
+  "name": "MIVA | Software sob medida",
+  "short_name": "MIVA",
+  "description": "Desenvolvedor independente. Sistemas e sites que funcionam de verdade.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c1220",
+  "theme_color": "#38bdf8",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/apple-touch-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml"
+    }
+  ]
+}
